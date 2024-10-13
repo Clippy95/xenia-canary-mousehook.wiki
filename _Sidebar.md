@@ -3,8 +3,8 @@
 For Users:
 
 * [FAQ](https://github.com/Clippy95/xenia-canary-mousehook/wiki/FAQ)
-* [Config Setop](https://github.com/Clippy95/xenia-canary-mousehook/wiki/Config-Setup)
+* [Config Setup](https://github.com/Clippy95/xenia-canary-mousehook/wiki/Config-Setup)
 
 For Developers:
-* Contributing
+* [Contributing](https://github.com/Clippy95/xenia-canary-mousehook/wiki/Contributing)
 * Camera units
