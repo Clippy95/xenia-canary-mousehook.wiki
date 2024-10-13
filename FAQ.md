@@ -13,7 +13,7 @@
 
 
 * Mousehook isn't working in a supported title and I have a controller connected!
-   * Disconnect controller as it takes priority or change `hid = "any"` in the config file to  `hid = "winkey"`
+   * Disconnect controller or change `hid = "any"` in the config file to  `hid = "winkey"`
 
 
 * Can I use mixed input? (Controller + Mouse)
